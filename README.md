@@ -18,6 +18,11 @@
 [![PyPI - License](https://img.shields.io/pypi/l/pydantic-settings-export)][license]
 [![skills.sh](https://skills.sh/b/jag-k/pydantic-settings-export)](https://skills.sh/jag-k/pydantic-settings-export)
 
+> [!NOTE]
+> Fork of  [Jag-k's Pydantic-Settings-Export](https://github.com/jag-k/pydantic-settings-export)
+
+
+
 Generate documentation and example config files from [pydantic-settings] models.
 
 `pydantic-settings-export` reads `BaseSettings` classes or instances and writes the same configuration contract to the
